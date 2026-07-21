@@ -9,5 +9,5 @@ Primera Prueba
 Ampliammos mi prueba
 
 ```bash
-ls-ls;
+ls-ls
 ````

@@ -6,8 +6,8 @@
 
 Primera Prueba
 
-Ampliammos mi prueba
+Ampliamos mi prueba
 
 ```bash
 ls-ls
-````
+```

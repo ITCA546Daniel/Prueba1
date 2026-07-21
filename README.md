@@ -4,9 +4,7 @@
 
 ### Subtitulo nivel 3
 
-Primera Prueba
-
-Ponemos la *descripcion sencilla
+Ponemos la descripcion sencilla
 
 Ampliamos mi prueba
 
